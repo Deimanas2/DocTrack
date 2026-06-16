@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/backend/database.sql" value="5d078e4f-09a6-4bc8-af98-f0798d2e3c89" />
+    <file url="file://$PROJECT_DIR$/backend/seed.sql" value="5d078e4f-09a6-4bc8-af98-f0798d2e3c89" />
+  </component>
+</project>
